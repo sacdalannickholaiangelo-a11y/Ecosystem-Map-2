@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Leaflet Earth-Style Slideshow</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Leaflet CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <style>
+      html, body {
+        height: 100%;
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background-color: #000;
+        color: #fff;
+      }
+      #map {
+        height: 70%;
+        width: 100%;
+      }
+      .info-panel {
+        height: 30%;
+        background: rgba(0, 0, 0, 0.8);
+        padding: 15px;
+        text-align: center;
+      }
+      .info-panel img {
+        max-height: 150px;
+        border-radius: 10px;
+        margin-top: 10px;
+      }
+      button {
+        margin: 10px;
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        background: #4caf50;
+        color: white;
+      }
+      button:hover {
+        background: #43a047;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="map"></div>
+    <div class="info-panel">
+      <h2 id="landmark-title">Loading map...</h2>
+      <p id="landmark-description"></p>
+      <img id="landmark-image" src="" alt="" style="display:none;">
+      <div>
+        <button onclick="prevLandmark()">Previous</button>
+        <button onclick="nextLandmark()">Next</button>
+      </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script>
+      let map, features = [], markers = [], currentIndex = 0;
+
+      async function loadGeoJSON() {
+        const response = await fetch("ecosystem.json");
+        const geojson = await response.json();
+        features = geojson.features;
+        initMap();
+      }
+
+      function initMap() {
+        const firstCoords = features[0].geometry.coordinates;
+        const firstLatLng = [firstCoords[1], firstCoords[0]];
+
+        // Initialize map with Esri satellite tiles
+        map = L.map("map").setView(firstLatLng, 10);
+        L.tileLayer(
+          "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+          { attribution: "Tiles © Esri" }
+        ).addTo(map);
+
+        // Add markers for all features
+        features.forEach((feature, i) => {
+          const coords = feature.geometry.coordinates;
+          const latLng = [coords[1], coords[0]];
+          const props = feature.properties || {};
+
+          const name = props.name || `Location ${i + 1}`;
+          const desc = props.description || "";
+          const img = props.image ? `<br><img src="${props.image}" width="120" style="border-radius:8px;">` : "";
+
+          const popupContent = `<b>${name}</b><br>${desc}${img}`;
+
+          const marker = L.marker(latLng).addTo(map);
+          marker.bindPopup(popupContent);
+          markers.push(marker);
+        });
+
+        updateInfo();
+      }
+
+      function updateInfo() {
+        const feature = features[currentIndex];
+        const coords = feature.geometry.coordinates;
+        const latLng = [coords[1], coords[0]];
+        const props = feature.properties || {};
+
+        map.setView(latLng, 12);
+        markers[currentIndex].openPopup();
+
+        document.getElementById("landmark-title").innerText = props.name || `Location ${currentIndex + 1}`;
+        document.getElementById("landmark-description").innerText = props.description || "";
+
+        const imgEl = document.getElementById("landmark-image");
+        if (props.image) {
+          imgEl.src = props.image;
+          imgEl.style.display = "block";
+        } else {
+          imgEl.style.display = "none";
+        }
+      }
+
+      function nextLandmark() {
+        currentIndex = (currentIndex + 1) % features.length;
+        updateInfo();
+      }
+
+      function prevLandmark() {
+        currentIndex = (currentIndex - 1 + features.length) % features.length;
+        updateInfo();
+      }
+
+      window.onload = loadGeoJSON;
+    </script>
+  </body>
+</html>

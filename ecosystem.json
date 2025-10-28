@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.1710389, 14.9967842, 0] },
+      "properties": {
+        "name": "Bulacan",
+        "description": "djawefj",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Bulacan_Province_Capitol.jpg"
+      },
+      "id": "046DCE23B73B187AA666"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [120.8578491, 14.8878891, 0] },
+      "properties": {
+        "name": "Angat River",
+        "description": "dkhwaefha",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Angat_River.jpg"
+      },
+      "id": "0C1CC6E7403B187C2564"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [120.8244103, 14.7972799, 0] },
+      "properties": {
+        "name": "Kalero River",
+        "description": "kjbaejkwf",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Kalero_River_Bulacan.jpg"
+      },
+      "id": "0AE7EEC2EE3B188240C6"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.0636783, 14.9673753, 0] },
+      "properties": {
+        "name": "Dona Remedios Trinidad",
+        "description": "dkajejefjbw",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/DRT_Bulacan_Viewdeck.jpg"
+      },
+      "id": "0FD71E6E323B18891549"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.15, 15.1, 0] },
+      "properties": {
+        "name": "Bulacan Peak",
+        "description": "kdjaewhkfuag",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bulacan_Peak.jpg"
+      },
+      "id": "0A7B17F0683B188A1B24"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.3, 14.9166667, 0] },
+      "properties": {
+        "name": "Mount Etnora",
+        "description": "dbawejkfhjab",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Sierra_Madre_Philippines.jpg"
+      },
+      "id": "0AF5DA27563B188A9028"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.0920689, 14.9623319, 0] },
+      "properties": {
+        "name": "Puning Cave",
+        "description": "dkjawhefkj",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Puning_Cave_Bulacan.jpg"
+      },
+      "id": "0ECEC5D64E3B188F4994"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.1131673, 15.0993906, 0] },
+      "properties": {
+        "name": "Verdivia Falls",
+        "description": "dkawhfkjae",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/2e/45/2a/verdivia-falls.jpg?w=900&h=500&s=1"
+      },
+      "id": "0CEFF36F7E3B188FC7A8"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.1367816, 14.8852565, 0] },
+      "properties": {
+        "name": "Ipo Dam View Deck",
+        "description": "fwakejfkjen",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ipo_Dam_Bulacan.jpg"
+      },
+      "id": "0F0B43D3773B27B5AEF6"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [120.841978, 14.7523034, 0] },
+      "properties": {
+        "name": "Bulakan Mangrove Nursery / Bakawan ng Bulakan",
+        "description": "eakwhkvjfna",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Mangrove_Forest_Bulacan.jpg"
+      },
+      "id": "018DCF6F9D3B27B82B8C"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [120.9058691, 14.7214219, 0] },
+      "properties": {
+        "name": "Binuangan",
+        "description": "dcabwejfb",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Binuangan_Bulacan.jpg"
+      },
+      "id": "0C5523477A3B27BCE956"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.0910372, 15.1627363, 0] },
+      "properties": {
+        "name": "Mount Manalmon",
+        "description": "fawejbcka",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Mt_Manalmon_Bulacan.jpg"
+      },
+      "id": "019ABFD3D23B27C4CD76"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.0917059, 14.8645434, 0] },
+      "properties": {
+        "name": "Pinagrealan Cave",
+        "description": "cjbasjkhvfksn",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pinagrealan_Cave_Bulacan.jpg"
+      },
+      "id": "03F2915BDB3B27F8CE18"
+    }
+  ]
+}
